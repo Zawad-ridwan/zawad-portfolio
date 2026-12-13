@@ -45,13 +45,6 @@ export default function Hero() {
             </a>
           </div>
         </div>
-
-        {site.availability && (
-          <p className="mt-7 inline-flex items-center gap-2.5 text-[0.9rem] text-muted">
-            <span className="size-2 rounded-full bg-ok ring-4 ring-ok/25" aria-hidden />
-            {site.availability}
-          </p>
-        )}
       </div>
     </section>
   );

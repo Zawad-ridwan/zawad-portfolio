@@ -62,7 +62,22 @@ export default function Journey() {
 
         <div id="journey-panel" role="tabpanel" aria-labelledby={`journey-tab-${selected}`} className="min-w-0">
           <h3 className="font-head text-[1.35rem] font-bold leading-snug">
-            {item.title} <span className="text-accent">@ {item.org}</span>
+            {item.title}{" "}
+            <span className="text-accent">
+              @{" "}
+              {"url" in item && item.url ? (
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent"
+                >
+                  {item.org}
+                </a>
+              ) : (
+                item.org
+              )}
+            </span>
           </h3>
           <p className="mb-4.5 mt-1.5 text-[0.88rem] tabular-nums text-muted">{item.period}</p>
           <ul className="grid max-w-[62ch] gap-3">

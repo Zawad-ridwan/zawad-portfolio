@@ -6,8 +6,7 @@ export const site = {
   location: "Dhaka, Bangladesh",
   intro:
     "Computer Science graduate from BRAC University. I build web applications end to end, from the database to the interface.",
-  availability: "Open to full-stack developer roles", // set to "" to hide
-  url: "https://zawad-portfolio-alpha.vercel.app", // TODO: your live URL once deployed (used for share previews)
+  url: "https://zawad-portfolio-alpha.vercel.app", // live address (used for share previews)
 };
 
 export const links = {
@@ -19,8 +18,8 @@ export const links = {
 
 export const navItems = [
   { id: "about", label: "About" },
-  { id: "skills", label: "Skills" },
   { id: "journey", label: "Journey" },
+  { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
   { id: "contact", label: "Contact" },
 ];
@@ -40,18 +39,17 @@ export const skills = [
     items: [
       { name: "JavaScript", short: "JS" },
       { name: "TypeScript", short: "TS" },
+      { name: "Java", short: "Jv" },
+      { name: "Python", short: "Py" },
       { name: "PHP", short: "PHP" },
       { name: "HTML5", short: "H5" },
       { name: "CSS3", short: "C3" },
-      { name: "Python", short: "Py" },
     ],
   },
   {
     group: "Frontend",
     items: [
       { name: "React", short: "Re" },
-      { name: "React Router", short: "RR" },
-      { name: "React Query", short: "RQ" },
       { name: "Tailwind CSS", short: "Tw" },
       { name: "Motion", short: "Mn" },
       { name: "Responsive Design", short: "RD" },
@@ -64,6 +62,7 @@ export const skills = [
       { name: "Node.js", short: "No" },
       { name: "Express.js", short: "Ex" },
       { name: "Laravel", short: "Lv" },
+      { name: "Java Spring Boot", short: "SB" },
       { name: "REST API Design", short: "API" },
       { name: "JWT Authentication", short: "JWT" },
       { name: "Role-Based Access Control", short: "RB" },
@@ -74,7 +73,6 @@ export const skills = [
     items: [
       { name: "MongoDB", short: "Mo" },
       { name: "Mongoose", short: "Mg" },
-      { name: "Eloquent ORM", short: "EO" },
       { name: "Schema Design", short: "SD" },
     ],
   },
@@ -92,15 +90,23 @@ export const skills = [
       { name: "Git", short: "Git" },
       { name: "GitHub", short: "GH" },
       { name: "GitHub Actions (CI)", short: "CI" },
-      { name: "ESLint", short: "ES" },
-      { name: "Prettier", short: "Pr" },
-      { name: "PHPUnit", short: "PU" },
       { name: "Vercel", short: "Vc" },
     ],
   },
 ];
 
 export const journey = [
+  {
+    tab: "Currently",
+    title: "Intern",
+    org: "Pridesys IT LTD",
+    url: "https://pridesys.com/", // makes the company name a link
+    period: "Oct 2026 – Present",
+    points: [
+      "Pridesys IT LTD is a leading software and ERP solution provider in Bangladesh.",
+      "I am a software intern at the company, learning new frameworks and deployment.",
+    ],
+  },
   {
     tab: "University",
     title: "B.Sc. in Computer Science & Engineering",
@@ -109,17 +115,6 @@ export const journey = [
     points: [
       "Built a foundation in data structures, algorithms, databases and software engineering.",
       "Wrote coursework and lab projects in Python and JavaScript.",
-    ],
-  },
-  {
-    tab: "Today",
-    title: "Full-Stack Developer",
-    org: "Dhaka",
-    period: "Now",
-    points: [
-      "Building web apps with React, TypeScript, Node.js, Express, MongoDB and Laravel.",
-      "Currently building Travel Tracker, a travel site with custom-designed UI components.",
-      "Open to full-stack developer roles.",
     ],
   },
 ];
@@ -161,8 +156,8 @@ export const projects: Project[] = [
   {
     title: "Travel Tracker",
     description:
-      "A travel tracking website built on frontend UI components I'm designing myself. Still in the making.",
-    tags: ["Custom UI components", "Frontend"],
+      "A MERN trip planning and passport-stamp web app. Plan itineraries and budgets, explore destinations on a map, and collect stamps and badges as you check in.",
+    tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Express.js", "Node.js", "MongoDB", "GitHub Actions"],
     repo: "https://github.com/Zawad-ridwan/Travel-Tracker",
     live: "",
     // inProgress: true,
