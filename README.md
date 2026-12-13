@@ -6,7 +6,7 @@ My personal portfolio website. It introduces who I am, what I know, where I have
  
 ## About me
  
-I am Zawad, a Full-Stack Software Developer based in Dhaka, Bangladesh. I graduated in Computer Science and Engineering from BRAC University and I build web applications end to end, from the database to the interface. I am currently a software intern at [Pridesys IT LTD](https://pridesys.com/).
+I am Zawad, a Full-Stack Software Developer based in Dhaka, Bangladesh. I graduated in Computer Science and Engineering from BRAC University, and I build web applications end-to-end, from the database to the interface. I am currently a software intern at [Pridesys IT LTD](https://pridesys.com/).
  
 - GitHub: [Zawad-ridwan](https://github.com/Zawad-ridwan)
 - LinkedIn: [zawad-ridwan-10b68928b](https://www.linkedin.com/in/zawad-ridwan-10b68928b/)
@@ -29,10 +29,10 @@ The site is a single page with these sections, in order:
  
 | Project | Description | Stack |
 | --- | --- | --- |
-| [Jachai](https://github.com/Zawad-ridwan/Jachai-) | A multi-modal web filtering browser extension that reads a page, runs it past AI models and rewrites it with DOM scripting | JavaScript, WebExtensions API |
+| [Jachai](https://github.com/Zawad-ridwan/Jachai-) | A multi-modal web filtering browser extension that reads a page, runs it past AI models, and rewrites it with DOM scripting | JavaScript, WebExtensions API |
 | [Grocery Track BD](https://github.com/Funcoder-MADARA/GroceryTrackBD) | A web platform for Bangladesh's grocery supply chain connecting shopkeepers, product companies and delivery workers | React, TypeScript, Node.js, Express.js, MongoDB |
-| [Event Management System](https://github.com/Zawad-ridwan/Event_Management_System) | A full-stack event management app built with Laravel on the MVC pattern | PHP, Laravel, Tailwind CSS |
-| [Travel Tracker](https://github.com/Zawad-ridwan/Travel-Tracker) | A MERN trip planning and passport-stamp app with itineraries, budgets, a destination map and badges | React, TypeScript, Vite, Express.js, MongoDB |
+| [Event Management System](https://github.com/Zawad-ridwan/Event_Management_System) | A full-stack event management app built with Laravel using the MVC pattern | PHP, Laravel, Tailwind CSS |
+| [Travel Tracker](https://github.com/Zawad-ridwan/Travel-Tracker) | A MERN trip planning and passport-stamp app with itineraries, budgets, a destination map, and badges | React, TypeScript, Vite, Express.js, MongoDB |
  
 ## Features
  
