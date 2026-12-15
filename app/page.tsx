@@ -1,3 +1,4 @@
+import Awards from "@/components/Awards";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -17,6 +18,7 @@ export default function Home() {
         <Journey />
         <Skills />
         <Projects />
+        <Awards />
         <Contact />
       </main>
       <Footer />

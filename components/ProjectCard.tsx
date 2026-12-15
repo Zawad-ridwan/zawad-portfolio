@@ -1,14 +1,32 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import type { Project } from "@/lib/data";
 import { ExternalIcon, FolderIcon, GitHubIcon } from "./Icons";
 
 const linkStyle =
-  "inline-grid size-9 place-items-center rounded-md text-muted transition-colors hover:text-accent";
+  "inline-grid size-9 place-items-center rounded-md text-muted transition-colors hover:text-accent group-hover:text-accent";
 
 export default function ProjectCard({ project }: { project: Project }) {
   const { title, description, tags, repo, live, inProgress } = project;
+  const ref = useRef<HTMLElement>(null);
+
+  // The travelling light only runs while the card is on screen.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver(([entry]) => {
+      el.dataset.inview = entry.isIntersecting ? "true" : "false";
+    });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   return (
-    <article className="group flex h-full flex-col rounded-xl border border-line bg-surface p-7 transition duration-300 hover:-translate-y-1.5 hover:border-accent/60">
+    <article
+      ref={ref}
+      className="beam group flex h-full flex-col rounded-xl border border-line bg-surface p-7 transition duration-250 hover:-translate-y-1 hover:border-accent hover:shadow-[0_8px_28px_-10px_color-mix(in_srgb,var(--accent)_45%,transparent)]"
+    >
       <div className="mb-6.5 flex items-center justify-between text-accent">
         <FolderIcon className="size-9 [stroke-width:1.5]" />
         <div className="flex gap-1">

@@ -9,6 +9,21 @@ export const site = {
   url: "https://zawad-portfolio-alpha.vercel.app", // live address (used for share previews)
 };
 
+// Words that roll after "A Full-Stack Developer who builds" in the hero line (see components/RollingRole.tsx).
+export const roles = ["web apps", "REST APIs", "browser extensions", "database schemas", "UI components"];
+
+export const awards = [
+  {
+    title: "Galactic Problem Solver",
+    event: "NASA International Space Apps Challenge 2025",
+    date: "October 4–5, 2025",
+    description:
+      "Awarded for outstanding participation and contributions in addressing global challenges affecting Earth and space during the NASA Space Apps Challenge.",
+    image: "/certificates/nasa-space-apps-2025.jpg",
+    pdf: "/certificates/nasa-space-apps-2025.pdf",
+  },
+];
+
 export const links = {
   email: "zawad.ridwan2002@gmail.com", // contact form messages go here
   github: "https://github.com/Zawad-ridwan",
@@ -21,6 +36,7 @@ export const navItems = [
   { id: "journey", label: "Journey" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
+  { id: "awards", label: "Awards" },
   { id: "contact", label: "Contact" },
 ];
 
